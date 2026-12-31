@@ -1,0 +1,36 @@
+name: Fedora 45 RPM candidate (manual only)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rpm:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    container: fedora:45
+    timeout-minutes: 45
+    steps:
+      - name: Install build toolchain in disposable container
+        run: |
+          dnf -y install git rust cargo gcc make pkgconf-pkg-config rpm-build desktop-file-utils python3 tar gzip findutils coreutils curl mesa-vulkan-drivers vulkan-loader libxkbcommon libxkbcommon-x11 libwayland-client fontconfig hwdata xorg-x11-server-Xvfb xorg-x11-xauth
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Verify the synthetic local-summary fixture
+        run: python3 -B integrations/local-summary/test_sanitize.py
+      - name: Build, check and verify checksums
+        # checkout's temporary HOME is not retained by later container steps.
+        # Trust only the exact disposable runner checkout, never all directories.
+        env:
+          GIT_CONFIG_COUNT: "1"
+          GIT_CONFIG_KEY_0: safe.directory
+          GIT_CONFIG_VALUE_0: ${{ github.workspace }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          bash packaging/build-candidate.sh
+      - name: Show verification evidence (no artifact upload)
+        run: |
+          cat packaging-artifacts/build-inputs.txt
+          cat packaging-artifacts/SHA256SUMS
+          cat packaging-artifacts/RELEASE-BLOCKED.txt

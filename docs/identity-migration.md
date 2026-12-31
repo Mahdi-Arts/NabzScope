@@ -1,0 +1,19 @@
+# NabzScope desktop identity migration
+
+The desktop ID changes from `io.github.thelinuxitguy.TligBenchmark` through `io.github.Mahdi_Arts.MahdiYarTLIG` to `io.github.Mahdi_Arts.NabzScope`. The launcher filename, icon filename, MIME XML filename and Wayland application ID agree. The GNU/Linux desktop-entry specification recommends D-Bus-compatible identifiers and underscore substitutions for hyphenated domain labels: https://specifications.freedesktop.org/desktop-entry/latest-single/. The chosen GitHub-namespace ID is for this edition; it is not a guarantee of future Flathub verification.
+
+## Preserved contracts
+
+- The new executable and RPM are `nabzscope`. Previous `tlig-benchmark` and `tlig-benchmark-mahdiyar` installs must be migrated through their owning installation mechanism, with rollback tested. Never overwrite unmanaged entries or delete user settings.
+- MIME type `application/x-tligtrace`, trace extension `.tligtrace`, and MIME XML content are unchanged.
+- User data/config/cache paths under `tlig-benchmark`, eframe run-native names, tray lock, existing certificate and pairing are unchanged. The desktop ID is case-sensitive; COSMIC dock pins/desktop associations may need migration. Verify actual eframe window persistence in a disposable profile before release.
+- Original upstream attribution and MIT license remain intact; no data migration or upload.
+
+## Reversible migration (only with owner approval, before installation)
+
+1. Close TLIG and record which package/source install owns its files. Locate both exact old IDs in XDG application directories (user data home, any XDG data dirs, `/usr/local/share/applications`, `/usr/share/applications`). Check `rpm -qf` for system files; never manually remove RPM-owned content. Back up the exact legacy entries and user MIME/default/dock association records to a protected local backup outside scanned desktop directories. Do not back up the full configuration or pairing secrets to GitHub.
+2. For the user's legacy unowned source installation, move only the exact old launcher, matching icon and MIME XML out of their respective XDG directories after backup. Do not move the binary or settings, use wildcards, or remove unrelated upstream files. Confirm no legacy entry remains in higher-precedence XDG paths. Keep the old upstream installed package managed via RPM if a different binary location is genuinely intended, but never leave duplicate active launchers in this single-canonical-install workflow. For an old RPM of this *same* edition, use a package-manager upgrade so obsolete owned files are removed through the transaction; ensure release revision advances at packaging time if applicable. The RPM must not alter users' home directories in a scriptlet.
+3. Install the new edition through the selected canonical mechanism. Check that exactly one active desktop entry resolves, icon loads, app ID matches Wayland grouping, actions work and existing trace opens. With the user, re-pin the new dock ID and migrate the old default MIME association to the new desktop ID only if it was the prior default; preserve all other associations. Update desktop/icon/MIME caches for the chosen prefix as normal by the installer; no overwriting unrelated defaults. Source `make install` refuses an existing old same-prefix launcher; `install.sh` also detects old launchers in common user and system paths. Do not bypass the guard by using DESTDIR except for isolated packaging.
+4. Rollback: close the edition; uninstall only the new package/installed entry using its canonical installer, reinstall/restore the prior binary if required, restore backed-up old entries/associations with original permissions and re-pin old ID. Re-test original association and settings. Never delete recording, state, or pairing data to repair a launcher.
+
+No installation, removal, cache refresh, dock reconfiguration, or user settings edit is performed by this patch itself.

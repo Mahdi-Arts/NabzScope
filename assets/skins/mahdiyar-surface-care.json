@@ -1,0 +1,56 @@
+{
+  "format": 1,
+  "id": "mahdiyar-surface-care",
+  "name": "NabzScope · Surface Care",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "Power, temperature and CPU overview for portable computers; no invented battery data.",
+  "header": {
+    "title": "NabzScope · Surface Care",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#132122",
+    "tile": "#1C3030",
+    "border": "#587C77"
+  },
+  "ink": {
+    "primary": "#F3F9F8",
+    "secondary": "#B6D2CC",
+    "power": "#A6E9A3",
+    "thermal": "#FFBE73",
+    "cpu": "#72E1D0"
+  },
+  "typography": {
+    "size": 15
+  },
+  "meters": {
+    "style": "rows",
+    "columns": 1,
+    "segments": 12,
+    "height": 34,
+    "unlit": 0.16
+  },
+  "quadrants": [
+    "power",
+    "thermal",
+    "cpu"
+  ],
+  "show": {
+    "processes": false,
+    "footer": false,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 0
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

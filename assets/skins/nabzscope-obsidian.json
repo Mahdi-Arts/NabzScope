@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "id": "nabzscope-obsidian",
+  "name": "Obsidian",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "Low-luminance compact readings.",
+  "header": {
+    "title": "NabzScope",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#000000",
+    "tile": "#11151B",
+    "border": "#394451"
+  },
+  "ink": {
+    "primary": "#F7F8FB",
+    "secondary": "#B9C1CE",
+    "cpu": "#6CE7A1",
+    "memory": "#D3AEFF",
+    "gpu": "#8EBBFF",
+    "thermal": "#FFB17C",
+    "disk": "#67D8C8",
+    "network": "#77D6F7",
+    "power": "#F7CA70"
+  },
+  "typography": {
+    "size": 14
+  },
+  "meters": {
+    "style": "rows",
+    "columns": 1,
+    "segments": 12,
+    "height": 26,
+    "showsGrid": false,
+    "unlit": 0.16
+  },
+  "quadrants": [
+    "cpu",
+    "memory",
+    "gpu",
+    "thermal",
+    "disk",
+    "network",
+    "power"
+  ],
+  "show": {
+    "processes": false,
+    "footer": true,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 0
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

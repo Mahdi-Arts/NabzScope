@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="NabzScope">
+  <title>NabzScope</title>
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172B38"/>
+      <stop offset="1" stop-color="#0A1420"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38CDBD"/>
+      <stop offset="1" stop-color="#91F3D7"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="118" height="118" rx="29" fill="url(#tile)" stroke="#38515F" stroke-width="2"/>
+  <!-- The open oscilloscope ring and pulse share a single central visual axis. -->
+  <path d="M100 45 A41 41 0 1 0 101 80" fill="none" stroke="#315A66" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M20 64 H40 L49 48 L61 84 L74 33 L87 64 H105" fill="none" stroke="url(#pulse)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="105" cy="64" r="5.5" fill="#F5C66A" stroke="#11222C" stroke-width="1.5"/>
+</svg>

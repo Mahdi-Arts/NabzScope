@@ -1,0 +1,59 @@
+{
+  "format": 1,
+  "id": "mahdiyar-studio",
+  "name": "NabzScope · Studio",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "GPU, memory, CPU and disk throughput for graphics and creative work.",
+  "header": {
+    "title": "NabzScope · Studio",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#16182B",
+    "tile": "#24263C",
+    "border": "#786DAD"
+  },
+  "ink": {
+    "primary": "#F7F3FF",
+    "secondary": "#C4BCDD",
+    "gpu": "#D2A7FF",
+    "memory": "#8DBBFF",
+    "cpu": "#5FDFD1",
+    "disk": "#EDC87F"
+  },
+  "typography": {
+    "size": 13
+  },
+  "meters": {
+    "style": "graph",
+    "columns": 2,
+    "segments": 12,
+    "height": 48,
+    "unlit": 0.16,
+    "showsGrid": true
+  },
+  "quadrants": [
+    "gpu",
+    "memory",
+    "cpu",
+    "disk"
+  ],
+  "show": {
+    "processes": false,
+    "footer": false,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 0
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

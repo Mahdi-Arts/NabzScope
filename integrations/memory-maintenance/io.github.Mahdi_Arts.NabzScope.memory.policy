@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN" "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>MahdiArts</vendor>
+  <action id="io.github.Mahdi_Arts.NabzScope.memory.swap">
+    <description>Safely reset /dev/zram0 swap</description>
+    <message>Administrator authorization is required to temporarily disable and restore /dev/zram0 swap.</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin</allow_active></defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/nabzscope-memory-helper</annotate>
+    <annotate key="org.freedesktop.policykit.exec.argv1">--swap</annotate>
+  </action>
+  <action id="io.github.Mahdi_Arts.NabzScope.memory.cache">
+    <description>Trim reclaimable file page cache</description>
+    <message>Administrator authorization is required to sync and trim file page cache.</message>
+    <defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin</allow_active></defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/nabzscope-memory-helper</annotate>
+    <annotate key="org.freedesktop.policykit.exec.argv1">--cache</annotate>
+  </action>
+</policyconfig>

@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "id": "nabzscope-ivory",
+  "name": "Ivory",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "Warm light palette for daytime reading.",
+  "header": {
+    "title": "NabzScope",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#F4EBDD",
+    "tile": "#FFFCF6",
+    "border": "#888371"
+  },
+  "ink": {
+    "primary": "#242920",
+    "secondary": "#50554D",
+    "cpu": "#176D4B",
+    "memory": "#6F3999",
+    "gpu": "#245B91",
+    "thermal": "#9A411C",
+    "disk": "#147364",
+    "network": "#126588",
+    "power": "#785500"
+  },
+  "typography": {
+    "size": 14
+  },
+  "meters": {
+    "style": "bars",
+    "columns": 2,
+    "segments": 12,
+    "height": 34,
+    "showsGrid": false,
+    "unlit": 0.16
+  },
+  "quadrants": [
+    "cpu",
+    "memory",
+    "gpu",
+    "thermal",
+    "disk",
+    "network",
+    "power"
+  ],
+  "show": {
+    "processes": false,
+    "footer": true,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 0
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

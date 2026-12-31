@@ -1,0 +1,64 @@
+{
+  "format": 1,
+  "id": "mahdiyar-daylight",
+  "name": "NabzScope · Daylight",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "Bright, high-contrast overview for a light desktop or daytime work.",
+  "header": {
+    "title": "NabzScope · Daylight",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#F5F7F9",
+    "tile": "#FFFFFF",
+    "border": "#7D8C99"
+  },
+  "ink": {
+    "primary": "#172A3A",
+    "secondary": "#405568",
+    "cpu": "#006E65",
+    "memory": "#2859A3",
+    "gpu": "#6D36A5",
+    "thermal": "#A34616",
+    "disk": "#23663F",
+    "network": "#09658D",
+    "power": "#835C08"
+  },
+  "typography": {
+    "size": 14
+  },
+  "meters": {
+    "style": "bars",
+    "columns": 2,
+    "segments": 12,
+    "height": 34,
+    "unlit": 0.16
+  },
+  "quadrants": [
+    "cpu",
+    "memory",
+    "gpu",
+    "thermal",
+    "disk",
+    "network",
+    "power"
+  ],
+  "show": {
+    "processes": false,
+    "footer": true,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 0
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

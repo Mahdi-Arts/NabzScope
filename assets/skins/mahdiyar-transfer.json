@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "id": "mahdiyar-transfer",
+  "name": "NabzScope · Transfer",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "Network and disk activity next to each other, with CPU context; no aggregate link claim.",
+  "header": {
+    "title": "NabzScope · Transfer",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#0B1E30",
+    "tile": "#122D42",
+    "border": "#557D9C"
+  },
+  "ink": {
+    "primary": "#EDF9FF",
+    "secondary": "#B0CBDE",
+    "network": "#65D8FF",
+    "disk": "#F9CC82",
+    "cpu": "#8DE2C0"
+  },
+  "typography": {
+    "size": 13
+  },
+  "meters": {
+    "style": "graph",
+    "columns": 1,
+    "segments": 12,
+    "height": 42,
+    "unlit": 0.16,
+    "showsGrid": true
+  },
+  "quadrants": [
+    "network",
+    "disk",
+    "cpu"
+  ],
+  "show": {
+    "processes": false,
+    "footer": false,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 0
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

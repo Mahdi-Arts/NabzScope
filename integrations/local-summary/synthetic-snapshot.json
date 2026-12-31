@@ -1,0 +1,158 @@
+{
+  "t": 1,
+  "generation": 1,
+  "cpu": {
+    "usage": 31.3,
+    "kernel": 5,
+    "cores": [
+      {
+        "usage": 31.3,
+        "kernel": 5,
+        "mhz": 1000,
+        "kind": "Standard",
+        "node": 0
+      }
+    ],
+    "mhz": 1000,
+    "max_mhz": 2000,
+    "load": [
+      0.2,
+      0.3,
+      0.4
+    ],
+    "processes": 1,
+    "threads": 1,
+    "ctx_per_s": 100,
+    "uptime": 10
+  },
+  "mem": {
+    "total": 1000,
+    "used": 340,
+    "available": 660,
+    "free": 330,
+    "cached": 330,
+    "buffers": 0,
+    "dirty": 0,
+    "slab": 0,
+    "anon": 340,
+    "shared": 0,
+    "committed": 340,
+    "commit_limit": 1000,
+    "swap_total": 1000,
+    "swap_used": 60,
+    "compressed": [
+      120,
+      60
+    ],
+    "page_in_bps": 0,
+    "page_out_bps": 0
+  },
+  "pressure": {
+    "cpu": 5.1,
+    "memory": 2.6,
+    "io": 0
+  },
+  "disks": [
+    {
+      "name": "synthetic-private-disk",
+      "read_bps": 0,
+      "write_bps": 0,
+      "busy": 0,
+      "response_ms": 0,
+      "read_total": 0,
+      "write_total": 0
+    }
+  ],
+  "nets": [
+    {
+      "name": "synthetic-private-interface",
+      "physical": true,
+      "rx_bps": 0,
+      "tx_bps": 0,
+      "rx_total": 0,
+      "tx_total": 0
+    }
+  ],
+  "gpus": [
+    {
+      "name": "synthetic-private-gpu",
+      "driver": "synthetic-private-driver",
+      "busy": {
+        "Denied": "/synthetic/private/path"
+      },
+      "vram_used": null,
+      "vram_total": null,
+      "shared_used": null,
+      "shared_total": null,
+      "mhz": null,
+      "mem_mhz": null,
+      "watts": null,
+      "temp": null,
+      "fan_rpm": null
+    }
+  ],
+  "npus": [
+    {
+      "name": "synthetic-private-npu",
+      "busy": "Unsupported"
+    }
+  ],
+  "temps": [
+    {
+      "chip": "synthetic-private-chip",
+      "label": "synthetic-private-label",
+      "celsius": 39,
+      "critical": 100,
+      "cpu": true
+    }
+  ],
+  "fans": [
+    {
+      "label": "synthetic-private-fan",
+      "rpm": 0
+    }
+  ],
+  "power": {
+    "watts": {
+      "Denied": "/synthetic/private/path"
+    },
+    "source": "synthetic-private-power",
+    "domains": [],
+    "on_ac": null,
+    "batteries": [],
+    "profile": null,
+    "governor": null,
+    "driver": null,
+    "preference": null,
+    "boost": null
+  },
+  "procs": [
+    {
+      "pid": 42,
+      "ppid": 1,
+      "start": 1,
+      "facts": {
+        "name": "synthetic-private-process",
+        "cmdline": "synthetic-private-arg",
+        "exe": "/synthetic/private/exe",
+        "user": "synthetic-private-user",
+        "uid": 42,
+        "kernel": false,
+        "app": null
+      },
+      "state": "S",
+      "cpu": 0,
+      "mem": 1,
+      "threads": 1,
+      "nice": 0,
+      "cpu_time": 0,
+      "faults": 0,
+      "read_bps": "Unsupported",
+      "write_bps": "Pending",
+      "net_bps": {
+        "Denied": "synthetic-private-token"
+      },
+      "gpu": "Unsupported"
+    }
+  ]
+}

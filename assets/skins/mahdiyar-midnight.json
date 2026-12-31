@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "id": "mahdiyar-midnight",
+  "name": "NabzScope · Midnight",
+  "author": "MahdiYar contributors",
+  "description": "Deep navy and teal, restrained gold accents, original TLIG popout layout.",
+  "header": {
+    "title": "NabzScope"
+  },
+  "surfaces": {
+    "window": "#0B1725",
+    "tile": "#122536",
+    "border": "#B48C50"
+  },
+  "ink": {
+    "primary": "#EFF7F8",
+    "secondary": "#ACC8CE",
+    "cpu": "#4FD8C4",
+    "memory": "#8EB5FF",
+    "gpu": "#C4A7FF",
+    "thermal": "#F4BC6C",
+    "disk": "#8FDBA4",
+    "network": "#74D6F1",
+    "power": "#E8C06B"
+  },
+  "glow": {
+    "radius": 2
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "format": 1,
+  "id": "nabzscope-signature",
+  "name": "Signature",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "Brand palette with live history graphs.",
+  "header": {
+    "title": "NabzScope",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#0A1420",
+    "tile": "#172B38",
+    "border": "#38515F"
+  },
+  "ink": {
+    "primary": "#EFF9F7",
+    "secondary": "#B5CBCB",
+    "cpu": "#49D9C4",
+    "memory": "#B7AEFF",
+    "gpu": "#89BAFF",
+    "thermal": "#F4AB7A",
+    "disk": "#85DCA1",
+    "network": "#78D7F1",
+    "power": "#F5C66A"
+  },
+  "typography": {
+    "size": 13
+  },
+  "meters": {
+    "style": "graph",
+    "columns": 2,
+    "segments": 12,
+    "height": 34,
+    "showsGrid": true,
+    "unlit": 0.16
+  },
+  "quadrants": [
+    "cpu",
+    "memory",
+    "gpu",
+    "thermal",
+    "disk",
+    "network",
+    "power"
+  ],
+  "show": {
+    "processes": false,
+    "footer": true,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 2
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

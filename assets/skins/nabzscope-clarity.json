@@ -1,0 +1,66 @@
+{
+  "format": 1,
+  "id": "nabzscope-clarity",
+  "name": "Clarity",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "Readable labeled gauges with strong contrast.",
+  "header": {
+    "title": "NabzScope",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#151B25",
+    "tile": "#273242",
+    "border": "#64768A"
+  },
+  "ink": {
+    "primary": "#FFFFFF",
+    "secondary": "#D8E2ED",
+    "cpu": "#8BD5FF",
+    "memory": "#F2C66D",
+    "gpu": "#B9ABFF",
+    "thermal": "#FFB28C",
+    "disk": "#91DED0",
+    "network": "#91C9FC",
+    "power": "#F9D78A"
+  },
+  "typography": {
+    "size": 16
+  },
+  "meters": {
+    "style": "gauge",
+    "gaugeSize": 60,
+    "columns": 2,
+    "segments": 12,
+    "height": 55,
+    "showsGrid": false,
+    "unlit": 0.16
+  },
+  "quadrants": [
+    "cpu",
+    "memory",
+    "gpu",
+    "thermal",
+    "disk",
+    "network",
+    "power"
+  ],
+  "show": {
+    "processes": false,
+    "footer": true,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 0
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

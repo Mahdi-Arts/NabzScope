@@ -1,0 +1,60 @@
+{
+  "format": 1,
+  "id": "mahdiyar-developer",
+  "name": "NabzScope · Developer",
+  "author": "Mahdi Baghebanpour (Mahdi-Arts)",
+  "description": "Compact workstation view for builds: CPU, RAM, disk, thermal and power.",
+  "header": {
+    "title": "NabzScope · Developer",
+    "showControls": true
+  },
+  "metrics": {
+    "cornerRadius": 12,
+    "tileCornerRadius": 8,
+    "borderWidth": 1,
+    "padding": 10,
+    "sectionSpacing": 8
+  },
+  "surfaces": {
+    "window": "#171D25",
+    "tile": "#232D39",
+    "border": "#5B7181"
+  },
+  "ink": {
+    "primary": "#EBF1F5",
+    "secondary": "#B8C8D4",
+    "cpu": "#70D5CF",
+    "memory": "#A9BFFF",
+    "disk": "#A8E0AE",
+    "thermal": "#FFC688",
+    "power": "#E7D57F"
+  },
+  "typography": {
+    "size": 13
+  },
+  "meters": {
+    "style": "rows",
+    "columns": 2,
+    "segments": 12,
+    "height": 34,
+    "unlit": 0.16
+  },
+  "quadrants": [
+    "cpu",
+    "memory",
+    "disk",
+    "thermal",
+    "power"
+  ],
+  "show": {
+    "processes": true,
+    "footer": true,
+    "processCount": 3
+  },
+  "glow": {
+    "radius": 0
+  },
+  "shape": {
+    "kind": "rectangle"
+  }
+}

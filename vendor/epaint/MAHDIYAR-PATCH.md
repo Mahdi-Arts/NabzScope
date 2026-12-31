@@ -1,0 +1,2 @@
+# MahdiYar epaint bidi patch
+Source: epaint 0.38.1, crates.io archive with repository commit 4c9460b644b27168d16fdadf646f4390aab2250f (crates/epaint). Original dual license MIT OR Apache-2.0, both texts preserved. The local modification changes directional/font runs and glyph tracking to address Persian display while retaining logical strings. No benchmark or hardware measurement changes. Re-evaluate the patch when upstream epaint has complete bidi support.
